@@ -44,3 +44,19 @@ hr {
 .btn-xl {
   padding: 1rem 2rem;
 }
+
+.offgrid-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #e2dbdb;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(240, 95, 68, 0.6);
+  padding-bottom: 2px;
+}
+
+.offgrid-link:hover {
+  color: #f05f44;
+  border-bottom-color: #f05f44;
+}
